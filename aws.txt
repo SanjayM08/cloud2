@@ -1,0 +1,183 @@
+# 🌩️ **Basic AWS Concepts for Freshers – Interview Notes**
+
+## 🔹 **1. What is AWS?**
+
+AWS (Amazon Web Services) is a **cloud computing platform** that provides **on-demand services** like servers, storage, databases, networking, security, DevOps tools, AI, etc., over the internet.
+You **pay only for what you use**.
+
+---
+
+## 🔹 **2. Cloud Service Models**
+
+### ⭐ **IaaS – Infrastructure as a Service**
+
+* Raw infrastructure: servers, storage, network.
+* Examples: **EC2, EBS, VPC**
+
+### ⭐ **PaaS – Platform as a Service**
+
+* Platform to build applications.
+* Example: **Elastic Beanstalk, RDS**
+
+### ⭐ **SaaS – Software as a Service**
+
+* Ready-to-use software.
+* Example: **Gmail, Salesforce**
+
+---
+
+## 🔹 **3. AWS Global Infrastructure**
+
+* **Region** – geographic area (ex: ap-south-1 Mumbai)
+* **Availability Zone (AZ)** – multiple data centers inside a region
+* **Edge Locations** – used by **CloudFront CDN** for caching content
+
+---
+
+## 🔹 **4. EC2 (Elastic Compute Cloud)**
+
+* Virtual servers on AWS.
+* You choose **AMI, Instance Type (t2.micro, t3.medium…), Storage, Security Group**
+* Supports scaling using **Auto Scaling + Load Balancer**
+
+---
+
+## 🔹 **5. S3 (Simple Storage Service)**
+
+* Object storage service.
+* Used for backup, images, videos, logs, static website hosting.
+* Storage classes: **Standard, IA, Glacier**
+
+---
+
+## 🔹 **6. VPC (Virtual Private Cloud)**
+
+* Your **private network** in AWS.
+* Contains **Subnets (public/private), Route Tables, Internet Gateway, NAT Gateway, Security Groups, NACLs**.
+
+---
+
+## 🔹 **7. IAM (Identity and Access Management)**
+
+* Manages **users, groups, roles, policies**.
+* Provides **least privilege access, MFA security**.
+
+---
+
+## 🔹 **8. RDS (Relational Database Service)**
+
+* Managed SQL databases.
+* Supports **MySQL, PostgreSQL, Oracle, SQL Server, MariaDB, Aurora**.
+* Automatic backup, patches.
+
+---
+
+## 🔹 **9. Elastic Load Balancer (ELB)**
+
+Distributes incoming traffic across **multiple EC2 instances**.
+Types:
+
+* **Application LB**
+* **Network LB**
+* **Classic LB**
+
+---
+
+## 🔹 **10. Auto Scaling**
+
+Automatically **adds or removes EC2 instances** based on demand (CPU, memory).
+
+---
+
+## 🔹 **11. CloudWatch**
+
+Monitoring service for:
+
+* CPU, memory, logs, alarms
+
+---
+
+## 🔹 **12. CloudTrail**
+
+Tracks **API calls & activities** — auditing and security.
+
+---
+
+## 🔹 **13. Route 53**
+
+AWS **DNS service** — domain registration, routing policies.
+
+---
+
+## 🔹 **14. SNS vs SQS**
+
+| Service                | Purpose                      |
+| ---------------------- | ---------------------------- |
+| **SNS (Notification)** | Publish-Subscribe Messaging  |
+| **SQS (Queue)**        | Message Queue for decoupling |
+
+---
+
+## 🔹 **15. Public vs Private Subnet**
+
+* **Public subnet** – has **Internet Gateway**
+* **Private subnet** – uses **NAT** for outgoing internet
+
+---
+
+## 🔹 **16. Security Group vs NACL**
+
+| Feature | Security Group | NACL         |
+| ------- | -------------- | ------------ |
+| Level   | Instance level | Subnet level |
+| Rules   | Stateful       | Stateless    |
+
+---
+
+## 🔹 **17. Pricing Models**
+
+* **On-Demand**
+* **Reserved**
+* **Spot Instances**
+* **Savings Plan**
+
+---
+
+## 🔹 **18. High Availability vs Fault Tolerance**
+
+* **HA** – minimum downtime (spread across AZs)
+* **Fault Tolerance** – system keeps running even after failure
+
+---
+
+## 🔹 **19. What is Serverless?**
+
+No server management.
+Example: **AWS Lambda**
+
+---
+
+## 🔹 **20. AWS Free Tier**
+
+gives **EC2 t2.micro, S3, Lambda, RDS, etc. free for 12 months**.
+
+---
+
+## 🎯 Quick Sample Answers for Interview
+
+### 👉 “Why AWS?”
+
+* Cost-efficient
+* Scalable
+* Secure
+* Global network
+* Pay-as-you-go
+
+### 👉 “Explain Auto Scaling in one line.”
+
+> It automatically increases or decreases EC2 instances based on load.
+
+### 👉 “Explain S3 in one line.”
+
+> Object storage used for storing files, backup, static hosting.
+
