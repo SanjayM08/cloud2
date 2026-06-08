@@ -7,8 +7,6 @@ You **pay only for what you use**.
 
 ---
 
-## 🔹 **2. Cloud Service Models**
-
 ### ⭐ **IaaS – Infrastructure as a Service**
 
 * Raw infrastructure: servers, storage, network.
